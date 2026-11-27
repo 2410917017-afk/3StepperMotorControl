@@ -9,11 +9,11 @@ You can also include images in this folder and reference them in the markdown. E
 
 ## How it works
 
-Explain how your project works
+3 stepper motor control circuit
 
 ## How to test
 
-Explain how to use your project
+Setting the control pins: step, dir, en; in function and evaluating the outputs.
 
 ## External hardware
 
